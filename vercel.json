@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "www.odontologiayenmar.com" }], "destination": "https://odontologiayenmar.com/:path*", "permanent": true }
+  ]
+}
